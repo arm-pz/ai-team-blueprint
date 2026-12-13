@@ -6,6 +6,8 @@ An agent skill that plans your first team of AI agents. Tell it your goal, skill
 npx skills add arm-pz/ai-team-blueprint
 ```
 
+Also on ClawHub: https://clawhub.ai/arm-pz/skills/ai-team-blueprint
+
 Ask it things like:
 - "I want to set up a small team of AI agents for my business. Where do I start?"
 - "Design me a 3-agent setup for content research and writing."
